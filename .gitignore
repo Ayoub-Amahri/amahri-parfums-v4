@@ -1,0 +1,35 @@
+# Dependencies and builds
+**/node_modules/
+**/vendor/
+**/dist/
+
+# Secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+**/.npmrc
+**/*.key
+**/*.pem
+**/*.pfx
+
+# Databases and backups
+**/*.sql
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.log
+
+# Laravel generated files
+/backend/public/storage
+/backend/storage/app/public/*
+!/backend/storage/app/public/.gitignore
+/backend/storage/app/private/*
+!/backend/storage/app/private/.gitignore
+/backend/bootstrap/cache/*
+!/backend/bootstrap/cache/.gitignore
+
+# Other
+**/permission-test.txt
+**/.vscode/
+**/.idea/
